@@ -1,0 +1,51 @@
+# --- Core & Utility Libraries ---
+# For making HTTP requests to the GitHub API
+requests>=2.31.0
+
+# For managing environment variables (good practice, e.g., for GitHub API tokens)
+python-dotenv>=0.21.0
+
+
+# --- LlamaIndex Framework for RAG ---
+# Core LlamaIndex package
+llama-index>=0.10.0
+
+# Integration for using local Ollama models
+llama-index-llms-ollama
+
+# Integration for using local Hugging Face embedding models
+llama-index-embeddings-huggingface
+
+
+# --- Machine Learning Model Dependencies ---
+# PyTorch is a dependency for running local sentence-transformer models
+torch>=2.0.0
+
+# The library that powers the Hugging Face embedding models
+sentence-transformers>=2.2.0
+
+# For creating the API server
+fastapi>=0.100.0
+
+# The server that runs FastAPI
+uvicorn>=0.23.0
+
+# --- Core & Utility Libraries ---
+requests>=2.31.0
+python-dotenv>=0.21.0
+
+# --- LlamaIndex Framework for RAG ---
+llama-index>=0.10.0
+llama-index-llms-ollama
+llama-index-embeddings-huggingface
+
+# --- Machine Learning Model Dependencies ---
+torch>=2.0.0
+sentence-transformers>=2.2.0
+
+# For creating the API server
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# For streaming Server-Sent Events (SSE)
+sse-starlette>=1.6.5

@@ -1,0 +1,8 @@
+https://github.com/rasbt/LLM-from-scratch
+https://github.com/microsoft/AIAgentsForBeginners
+https://github.com/GokuMohandas/Made-With-ML
+https://github.com/dair-ai/Prompt-Engineering-Guide
+https://github.com/mlabonne/llm-course
+https://github.com/steven2358/awesome-generative-ai
+https://github.com/patchy631/ai-engineering-hub/tree/main/paralegal-agent-crew
+https://github.com/patchy631/ai-engineering-hub

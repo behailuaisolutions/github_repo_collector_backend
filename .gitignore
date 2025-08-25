@@ -1,0 +1,30 @@
+# Python Virtual Environments
+# This is the most important rule for your situation
+venv/
+.venv/
+env/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and editor configuration
+.vscode/
+.idea/
+
+# Project-specific generated files
+# We don't want to track the indexes or the final output JSON
+storage/
+superpower_repos.json
+
+# Environment variables
+# Never commit your secrets or API keys!
+.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
